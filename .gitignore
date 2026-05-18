@@ -1,0 +1,12 @@
+# Archivos generados por Maven
+target/
+
+# Base de datos SQLite (se crea automáticamente)
+*.db
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de respaldo
+*.backup
